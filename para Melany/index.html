@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Mey 🌻</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    font-family:Georgia,serif;
+    background:#f8e8c8;
+}
+
+/* ================= INTRO ================= */
+
+#inicio{
+    position:fixed;
+    inset:0;
+    z-index:1000;
+    background:linear-gradient(135deg,#5c174f,#a92f65,#e85b76);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+    transition:1.2s ease;
+}
+
+#inicio h1{
+    font-size:42px;
+    margin-bottom:35px;
+    text-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+.girasolInicio{
+    width:180px;
+    cursor:pointer;
+    animation:latido 2s infinite ease-in-out;
+    filter:drop-shadow(0 10px 15px rgba(0,0,0,.3));
+}
+
+#inicio p{
+    margin-top:25px;
+    font-size:20px;
+}
+
+@keyframes latido{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+}
+
+/* ================= ESCENA ================= */
+
+#escena{
+    position:relative;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+    background:
+        radial-gradient(circle at 75% 20%,rgba(255,215,90,.5),transparent 20%),
+        linear-gradient(#f8dba5 0%,#f7e6c2 55%,#e8c985 100%);
+}
+
+/* ================= SOL ================= */
+
+.sol{
+    position:absolute;
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    background:#ffd95c;
+    right:10%;
+    top:8%;
+    box-shadow:
+        0 0 50px rgba(255,210,60,.7),
+        0 0 100px rgba(255,190,30,.35);
+}
+
+/* ================= DECORACIÓN ================= */
+
+.decoracion{
+    position:absolute;
+    color:rgba(128,73,25,.35);
+    font-size:25px;
+    z-index:1;
+}
+
+.d1{left:5%;top:10%;}
+.d2{left:12%;top:25%;}
+.d3{left:4%;top:45%;}
+.d4{right:8%;top:35%;}
+.d5{right:15%;top:55%;}
+.d6{left:45%;top:5%;}
+
+
+/* ==================================================
+   CORAZÓN DE GIRASOLES
+   ================================================== */
+
+.corazon{
+    position:absolute;
+    width:650px;
+    height:570px;
+    right:1%;
+    top:45%;
+    transform:translateY(-50%);
+    z-index:10;
+}
+
+/* Cada girasol */
+
+.flor{
+    position:absolute;
+    width:48px;
+    height:48px;
+    object-fit:contain;
+    opacity:0;
+    transform:scale(0);
+    filter:drop-shadow(0 4px 4px rgba(0,0,0,.18));
+
+    animation:
+        aparecer .7s ease-out forwards,
+        flotar 4s ease-in-out infinite;
+}
+
+@keyframes aparecer{
+    0%{
+        opacity:0;
+        transform:scale(0) rotate(-30deg);
+    }
+
+    70%{
+        opacity:1;
+        transform:scale(1.15) rotate(5deg);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1) rotate(0deg);
+    }
+}
+
+@keyframes flotar{
+    0%,100%{
+        margin-top:0;
+    }
+
+    50%{
+        margin-top:-5px;
+    }
+}
+
+
+/* ================= FORMA DEL CORAZÓN ================= */
+
+.f1{left:80px;top:35px;animation-delay:.2s}
+.f2{left:130px;top:15px;animation-delay:.3s}
+.f3{left:180px;top:10px;animation-delay:.4s}
+.f4{left:230px;top:25px;animation-delay:.5s}
+
+.f5{left:330px;top:25px;animation-delay:.6s}
+.f6{left:380px;top:10px;animation-delay:.7s}
+.f7{left:430px;top:15px;animation-delay:.8s}
+.f8{left:480px;top:35px;animation-delay:.9s}
+
+.f9{left:50px;top:70px;animation-delay:1s}
+.f10{left:100px;top:60px;animation-delay:1.1s}
+.f11{left:150px;top:55px;animation-delay:1.2s}
+.f12{left:200px;top:65px;animation-delay:1.3s}
+
+.f13{left:360px;top:65px;animation-delay:1.4s}
+.f14{left:410px;top:55px;animation-delay:1.5s}
+.f15{left:460px;top:60px;animation-delay:1.6s}
+.f16{left:510px;top:70px;animation-delay:1.7s}
+
+.f17{left:30px;top:115px;animation-delay:1.8s}
+.f18{left:80px;top:105px;animation-delay:1.9s}
+.f19{left:130px;top:100px;animation-delay:2s}
+.f20{left:180px;top:110px;animation-delay:2.1s}
+.f21{left:230px;top:120px;animation-delay:2.2s}
+
+.f22{left:330px;top:120px;animation-delay:2.3s}
+.f23{left:380px;top:110px;animation-delay:2.4s}
+.f24{left:430px;top:100px;animation-delay:2.5s}
+.f25{left:480px;top:105px;animation-delay:2.6s}
+.f26{left:530px;top:115px;animation-delay:2.7s}
+
+.f27{left:25px;top:160px;animation-delay:2.8s}
+.f28{left:75px;top:150px;animation-delay:2.9s}
+.f29{left:125px;top:145px;animation-delay:3s}
+.f30{left:175px;top:150px;animation-delay:3.1s}
+.f31{left:225px;top:160px;animation-delay:3.2s}
+.f32{left:275px;top:170px;animation-delay:3.3s}
+
+.f33{left:325px;top:170px;animation-delay:3.4s}
+.f34{left:375px;top:160px;animation-delay:3.5s}
+.f35{left:425px;top:150px;animation-delay:3.6s}
+.f36{left:475px;top:145px;animation-delay:3.7s}
+.f37{left:525px;top:150px;animation-delay:3.8s}
+.f38{left:575px;top:160px;animation-delay:3.9s}
+
+.f39{left:50px;top:205px;animation-delay:4s}
+.f40{left:100px;top:200px;animation-delay:4.1s}
+.f41{left:150px;top:200px;animation-delay:4.2s}
+.f42{left:200px;top:205px;animation-delay:4.3s}
+.f43{left:250px;top:215px;animation-delay:4.4s}
+.f44{left:300px;top:220px;animation-delay:4.5s}
+
+.f45{left:350px;top:220px;animation-delay:4.6s}
+.f46{left:400px;top:215px;animation-delay:4.7s}
+.f47{left:450px;top:205px;animation-delay:4.8s}
+.f48{left:500px;top:200px;animation-delay:4.9s}
+.f49{left:550px;top:205px;animation-delay:5s}
+
+.f50{left:75px;top:255px;animation-delay:5.1s}
+.f51{left:125px;top:250px;animation-delay:5.2s}
+.f52{left:175px;top:255px;animation-delay:5.3s}
+.f53{left:225px;top:260px;animation-delay:5.4s}
+.f54{left:275px;top:265px;animation-delay:5.5s}
+.f55{left:325px;top:265px;animation-delay:5.6s}
+.f56{left:375px;top:260px;animation-delay:5.7s}
+.f57{left:425px;top:255px;animation-delay:5.8s}
+.f58{left:475px;top:250px;animation-delay:5.9s}
+.f59{left:525px;top:255px;animation-delay:6s}
+
+.f60{left:120px;top:305px;animation-delay:6.1s}
+.f61{left:170px;top:310px;animation-delay:6.2s}
+.f62{left:220px;top:315px;animation-delay:6.3s}
+.f63{left:270px;top:320px;animation-delay:6.4s}
+.f64{left:320px;top:320px;animation-delay:6.5s}
+.f65{left:370px;top:315px;animation-delay:6.6s}
+.f66{left:420px;top:310px;animation-delay:6.7s}
+.f67{left:470px;top:305px;animation-delay:6.8s}
+
+.f68{left:165px;top:360px;animation-delay:6.9s}
+.f69{left:215px;top:365px;animation-delay:7s}
+.f70{left:265px;top:370px;animation-delay:7.1s}
+.f71{left:315px;top:370px;animation-delay:7.2s}
+.f72{left:365px;top:365px;animation-delay:7.3s}
+.f73{left:415px;top:360px;animation-delay:7.4s}
+
+.f74{left:215px;top:415px;animation-delay:7.5s}
+.f75{left:265px;top:420px;animation-delay:7.6s}
+.f76{left:315px;top:420px;animation-delay:7.7s}
+.f77{left:365px;top:415px;animation-delay:7.8s}
+
+.f78{left:265px;top:470px;animation-delay:7.9s}
+.f79{left:315px;top:470px;animation-delay:8s}
+
+
+/* ================= GIRASOLES EXTRA ================= */
+
+.f80{left:105px;top:35px;animation-delay:8.1s}
+.f81{left:155px;top:30px;animation-delay:8.2s}
+.f82{left:205px;top:40px;animation-delay:8.3s}
+
+.f85{left:355px;top:40px;animation-delay:8.6s}
+.f86{left:405px;top:35px;animation-delay:8.7s}
+.f87{left:455px;top:30px;animation-delay:8.8s}
+
+.f88{left:75px;top:80px;animation-delay:8.9s}
+.f89{left:125px;top:75px;animation-delay:9s}
+.f90{left:175px;top:80px;animation-delay:9.1s}
+.f91{left:225px;top:85px;animation-delay:9.2s}
+
+.f93{left:325px;top:80px;animation-delay:9.4s}
+.f94{left:375px;top:85px;animation-delay:9.5s}
+.f95{left:425px;top:80px;animation-delay:9.6s}
+.f96{left:475px;top:75px;animation-delay:9.7s}
+.f97{left:525px;top:80px;animation-delay:9.8s}
+
+.f98{left:55px;top:125px;animation-delay:9.9s}
+.f99{left:105px;top:120px;animation-delay:10s}
+.f100{left:155px;top:125px;animation-delay:10.1s}
+.f101{left:205px;top:130px;animation-delay:10.2s}
+.f102{left:255px;top:135px;animation-delay:10.3s}
+.f103{left:305px;top:135px;animation-delay:10.4s}
+
+.f104{left:355px;top:135px;animation-delay:10.5s}
+.f105{left:405px;top:130px;animation-delay:10.6s}
+.f106{left:455px;top:125px;animation-delay:10.7s}
+.f107{left:505px;top:120px;animation-delay:10.8s}
+
+.f108{left:50px;top:170px;animation-delay:10.9s}
+.f109{left:100px;top:165px;animation-delay:11s}
+.f110{left:150px;top:175px;animation-delay:11.1s}
+.f111{left:200px;top:180px;animation-delay:11.2s}
+.f112{left:250px;top:185px;animation-delay:11.3s}
+.f113{left:300px;top:190px;animation-delay:11.4s}
+
+.f114{left:350px;top:190px;animation-delay:11.5s}
+.f115{left:400px;top:185px;animation-delay:11.6s}
+.f116{left:450px;top:180px;animation-delay:11.7s}
+.f117{left:500px;top:175px;animation-delay:11.8s}
+.f118{left:550px;top:170px;animation-delay:11.9s}
+
+.f119{left:75px;top:215px;animation-delay:12s}
+.f120{left:125px;top:220px;animation-delay:12.1s}
+.f121{left:175px;top:225px;animation-delay:12.2s}
+.f122{left:225px;top:230px;animation-delay:12.3s}
+.f123{left:275px;top:235px;animation-delay:12.4s}
+.f124{left:325px;top:235px;animation-delay:12.5s}
+
+.f125{left:375px;top:230px;animation-delay:12.6s}
+.f126{left:425px;top:225px;animation-delay:12.7s}
+.f127{left:475px;top:220px;animation-delay:12.8s}
+.f128{left:525px;top:215px;animation-delay:12.9s}
+
+.f129{left:100px;top:270px;animation-delay:13s}
+.f130{left:150px;top:275px;animation-delay:13.1s}
+.f131{left:200px;top:280px;animation-delay:13.2s}
+.f132{left:250px;top:285px;animation-delay:13.3s}
+.f133{left:300px;top:290px;animation-delay:13.4s}
+
+.f134{left:350px;top:290px;animation-delay:13.5s}
+.f135{left:400px;top:285px;animation-delay:13.6s}
+.f136{left:450px;top:280px;animation-delay:13.7s}
+.f137{left:500px;top:275px;animation-delay:13.8s}
+
+.f138{left:145px;top:325px;animation-delay:13.9s}
+.f139{left:195px;top:330px;animation-delay:14s}
+.f140{left:245px;top:335px;animation-delay:14.1s}
+.f141{left:295px;top:340px;animation-delay:14.2s}
+
+.f142{left:345px;top:340px;animation-delay:14.3s}
+.f143{left:395px;top:335px;animation-delay:14.4s}
+.f144{left:445px;top:330px;animation-delay:14.5s}
+
+.f145{left:190px;top:375px;animation-delay:14.6s}
+.f146{left:240px;top:380px;animation-delay:14.7s}
+.f147{left:290px;top:385px;animation-delay:14.8s}
+.f148{left:340px;top:385px;animation-delay:14.9s}
+.f149{left:390px;top:380px;animation-delay:15s}
+
+.f150{left:240px;top:430px;animation-delay:15.1s}
+.f151{left:290px;top:435px;animation-delay:15.2s}
+.f152{left:340px;top:435px;animation-delay:15.3s}
+
+.f154{left:290px;top:475px;animation-delay:15.5s}
+
+
+/* ================= CARTA ================= */
+
+.carta{
+    position:absolute;
+    left:5%;
+    top:50%;
+    transform:translateY(-50%);
+    width:43%;
+    z-index:20;
+    color:#613b21;
+}
+
+.carta h2{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.carta p{
+    font-size:22px;
+    line-height:1.5;
+    margin-bottom:18px;
+}
+
+.firma{
+    font-size:28px;
+    text-align:center;
+    margin-top:20px;
+}
+
+
+/* ================= CONTADOR ================= */
+
+.contador{
+    margin-top:25px;
+    padding:15px;
+    border-radius:20px;
+    background:rgba(255,255,255,.3);
+    backdrop-filter:blur(5px);
+    text-align:center;
+}
+
+.contadorTitulo{
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+#tiempo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+
+/* ================= FLORES QUE CAEN ================= */
+
+.florCae{
+    position:fixed;
+    top:-80px;
+    z-index:50;
+    pointer-events:none;
+    animation:caer linear forwards;
+}
+
+@keyframes caer{
+    0%{
+        transform:translateY(-80px) rotate(0deg);
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+
+
+/* ================= PASTO ================= */
+
+.pasto{
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    height:75px;
+    background:linear-gradient(#76a83e,#4e762d);
+    z-index:15;
+    overflow:hidden;
+}
+
+.pasto span{
+    position:absolute;
+    bottom:18px;
+    font-size:30px;
+}
+
+.pasto span:nth-child(1){left:5%;}
+.pasto span:nth-child(2){left:18%;}
+.pasto span:nth-child(3){left:32%;}
+.pasto span:nth-child(4){left:65%;}
+.pasto span:nth-child(5){left:80%;}
+.pasto span:nth-child(6){left:93%;}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:800px){
+
+    .carta{
+        left:4%;
+        top:55%;
+        width:55%;
+    }
+
+    .carta h2{
+        font-size:21px;
+    }
+
+    .carta p{
+        font-size:15px;
+    }
+
+    .firma{
+        font-size:20px;
+    }
+
+    .corazon{
+        transform:translateY(-50%) scale(.58);
+        transform-origin:center;
+        right:-130px;
+    }
+
+    .sol{
+        width:100px;
+        height:100px;
+        right:8%;
+        top:7%;
+    }
+
+    #inicio h1{
+        font-size:30px;
+    }
+
+    .girasolInicio{
+        width:140px;
+    }
+
+}
+
+
+/* ==================================================
+   📱 AJUSTE ESPECIAL PARA CELULARES
+   ================================================== */
+
+@media(max-width:600px){
+
+    #inicio{
+        padding:20px;
+    }
+
+    #inicio h1{
+        font-size:28px;
+        margin-bottom:30px;
+    }
+
+    .girasolInicio{
+        width:145px;
+    }
+
+    #inicio p{
+        font-size:18px;
+        margin-top:20px;
+    }
+
+
+    /* ESCENA */
+
+    #escena{
+        min-height:100vh;
+        height:100vh;
+    }
+
+
+    /* SOL */
+
+    .sol{
+        width:75px;
+        height:75px;
+        right:7%;
+        top:5%;
+    }
+
+
+    /* DECORACIONES */
+
+    .decoracion{
+        font-size:20px;
+    }
+
+    .d1{left:5%;top:8%;}
+    .d2{left:8%;top:35%;}
+    .d3{left:5%;top:60%;}
+    .d4{right:5%;top:30%;}
+    .d5{right:8%;top:60%;}
+    .d6{left:45%;top:3%;}
+
+
+    /* ==================================================
+       CORAZÓN EN CELULAR
+       ================================================== */
+
+    .corazon{
+
+        width:650px;
+        height:570px;
+
+        left:50%;
+        right:auto;
+
+        top:28%;
+
+        transform:
+            translate(-50%,-50%)
+            scale(.38);
+
+        transform-origin:center center;
+
+        z-index:10;
+    }
+
+
+    /* ==================================================
+       CARTA EN CELULAR
+       ================================================== */
+
+    .carta{
+
+        left:6%;
+
+        top:61%;
+
+        width:88%;
+
+        transform:translateY(-50%);
+
+        text-align:center;
+
+        z-index:20;
+    }
+
+    .carta h2{
+
+        font-size:22px;
+
+        line-height:1.25;
+
+        margin-bottom:12px;
+    }
+
+    .carta p{
+
+        font-size:14px;
+
+        line-height:1.35;
+
+        margin-bottom:10px;
+    }
+
+    .firma{
+
+        font-size:20px;
+
+        margin-top:10px;
+    }
+
+
+    /* CONTADOR */
+
+    .contador{
+
+        margin-top:12px;
+
+        padding:10px;
+
+        border-radius:16px;
+    }
+
+    .contadorTitulo{
+
+        font-size:14px;
+
+        margin-bottom:5px;
+    }
+
+    #tiempo{
+
+        font-size:14px;
+
+    }
+
+
+    /* PASTO */
+
+    .pasto{
+
+        height:55px;
+
+    }
+
+    .pasto span{
+
+        bottom:10px;
+
+        font-size:22px;
+
+    }
+
+}
+
+
+/* ==================================================
+   📱 CELULARES PEQUEÑOS
+   ================================================== */
+
+@media(max-width:380px){
+
+    .corazon{
+
+        top:27%;
+
+        transform:
+            translate(-50%,-50%)
+            scale(.33);
+
+    }
+
+    .carta{
+
+        top:61%;
+
+        width:90%;
+
+        left:5%;
+
+    }
+
+    .carta h2{
+
+        font-size:20px;
+
+    }
+
+    .carta p{
+
+        font-size:13px;
+
+    }
+
+    .firma{
+
+        font-size:18px;
+
+    }
+
+    .contadorTitulo{
+
+        font-size:13px;
+
+    }
+
+    #tiempo{
+
+        font-size:12px;
+
+    }
+
+}
+</style>
+</head>
+
+
+<body>
+
+
+<!-- ================= INTRO ================= -->
+
+<div id="inicio">
+
+    <h1>🌻 De Angel Elías para Melany 🌻</h1>
+
+    <img
+        class="girasolInicio"
+        src="imgg/girasoll.png.png"
+        onclick="abrirCarta()"
+    >
+
+    <p>Toca el girasol</p>
+
+</div>
+
+
+
+<!-- ================= ESCENA ================= -->
+
+<div id="escena">
+
+    <div class="sol"></div>
+
+    <div class="decoracion d1">♡</div>
+    <div class="decoracion d2">✦</div>
+    <div class="decoracion d3">♡</div>
+    <div class="decoracion d4">✧</div>
+    <div class="decoracion d5">♡</div>
+    <div class="decoracion d6">✦</div>
+
+
+    <!-- ================= CORAZÓN ================= -->
+
+    <div class="corazon">
+
+        <img class="flor f1" src="imgg/girasoll.png.png">
+        <img class="flor f2" src="imgg/girasoll.png.png">
+        <img class="flor f3" src="imgg/girasoll.png.png">
+        <img class="flor f4" src="imgg/girasoll.png.png">
+
+        <img class="flor f5" src="imgg/girasoll.png.png">
+        <img class="flor f6" src="imgg/girasoll.png.png">
+        <img class="flor f7" src="imgg/girasoll.png.png">
+        <img class="flor f8" src="imgg/girasoll.png.png">
+
+        <img class="flor f9" src="imgg/girasoll.png.png">
+        <img class="flor f10" src="imgg/girasoll.png.png">
+        <img class="flor f11" src="imgg/girasoll.png.png">
+        <img class="flor f12" src="imgg/girasoll.png.png">
+
+        <img class="flor f13" src="imgg/girasoll.png.png">
+        <img class="flor f14" src="imgg/girasoll.png.png">
+        <img class="flor f15" src="imgg/girasoll.png.png">
+        <img class="flor f16" src="imgg/girasoll.png.png">
+
+        <img class="flor f17" src="imgg/girasoll.png.png">
+        <img class="flor f18" src="imgg/girasoll.png.png">
+        <img class="flor f19" src="imgg/girasoll.png.png">
+        <img class="flor f20" src="imgg/girasoll.png.png">
+        <img class="flor f21" src="imgg/girasoll.png.png">
+
+        <img class="flor f22" src="imgg/girasoll.png.png">
+        <img class="flor f23" src="imgg/girasoll.png.png">
+        <img class="flor f24" src="imgg/girasoll.png.png">
+        <img class="flor f25" src="imgg/girasoll.png.png">
+        <img class="flor f26" src="imgg/girasoll.png.png">
+
+        <img class="flor f27" src="imgg/girasoll.png.png">
+        <img class="flor f28" src="imgg/girasoll.png.png">
+        <img class="flor f29" src="imgg/girasoll.png.png">
+        <img class="flor f30" src="imgg/girasoll.png.png">
+        <img class="flor f31" src="imgg/girasoll.png.png">
+        <img class="flor f32" src="imgg/girasoll.png.png">
+
+        <img class="flor f33" src="imgg/girasoll.png.png">
+        <img class="flor f34" src="imgg/girasoll.png.png">
+        <img class="flor f35" src="imgg/girasoll.png.png">
+        <img class="flor f36" src="imgg/girasoll.png.png">
+        <img class="flor f37" src="imgg/girasoll.png.png">
+        <img class="flor f38" src="imgg/girasoll.png.png">
+
+        <img class="flor f39" src="imgg/girasoll.png.png">
+        <img class="flor f40" src="imgg/girasoll.png.png">
+        <img class="flor f41" src="imgg/girasoll.png.png">
+        <img class="flor f42" src="imgg/girasoll.png.png">
+        <img class="flor f43" src="imgg/girasoll.png.png">
+        <img class="flor f44" src="imgg/girasoll.png.png">
+
+        <img class="flor f45" src="imgg/girasoll.png.png">
+        <img class="flor f46" src="imgg/girasoll.png.png">
+        <img class="flor f47" src="imgg/girasoll.png.png">
+        <img class="flor f48" src="imgg/girasoll.png.png">
+        <img class="flor f49" src="imgg/girasoll.png.png">
+
+        <img class="flor f50" src="imgg/girasoll.png.png">
+        <img class="flor f51" src="imgg/girasoll.png.png">
+        <img class="flor f52" src="imgg/girasoll.png.png">
+        <img class="flor f53" src="imgg/girasoll.png.png">
+        <img class="flor f54" src="imgg/girasoll.png.png">
+        <img class="flor f55" src="imgg/girasoll.png.png">
+
+        <img class="flor f56" src="imgg/girasoll.png.png">
+        <img class="flor f57" src="imgg/girasoll.png.png">
+        <img class="flor f58" src="imgg/girasoll.png.png">
+        <img class="flor f59" src="imgg/girasoll.png.png">
+
+        <img class="flor f60" src="imgg/girasoll.png.png">
+        <img class="flor f61" src="imgg/girasoll.png.png">
+        <img class="flor f62" src="imgg/girasoll.png.png">
+        <img class="flor f63" src="imgg/girasoll.png.png">
+        <img class="flor f64" src="imgg/girasoll.png.png">
+        <img class="flor f65" src="imgg/girasoll.png.png">
+        <img class="flor f66" src="imgg/girasoll.png.png">
+        <img class="flor f67" src="imgg/girasoll.png.png">
+
+        <img class="flor f68" src="imgg/girasoll.png.png">
+        <img class="flor f69" src="imgg/girasoll.png.png">
+        <img class="flor f70" src="imgg/girasoll.png.png">
+        <img class="flor f71" src="imgg/girasoll.png.png">
+        <img class="flor f72" src="imgg/girasoll.png.png">
+        <img class="flor f73" src="imgg/girasoll.png.png">
+
+        <img class="flor f74" src="imgg/girasoll.png.png">
+        <img class="flor f75" src="imgg/girasoll.png.png">
+        <img class="flor f76" src="imgg/girasoll.png.png">
+        <img class="flor f77" src="imgg/girasoll.png.png">
+
+        <img class="flor f78" src="imgg/girasoll.png.png">
+        <img class="flor f79" src="imgg/girasoll.png.png">
+
+        <img class="flor f80" src="imgg/girasoll.png.png">
+        <img class="flor f81" src="imgg/girasoll.png.png">
+        <img class="flor f82" src="imgg/girasoll.png.png">
+        <img class="flor f85" src="imgg/girasoll.png.png">
+        <img class="flor f86" src="imgg/girasoll.png.png">
+        <img class="flor f87" src="imgg/girasoll.png.png">
+
+        <img class="flor f88" src="imgg/girasoll.png.png">
+        <img class="flor f89" src="imgg/girasoll.png.png">
+        <img class="flor f90" src="imgg/girasoll.png.png">
+        <img class="flor f91" src="imgg/girasoll.png.png">
+        <img class="flor f93" src="imgg/girasoll.png.png">
+        <img class="flor f94" src="imgg/girasoll.png.png">
+        <img class="flor f95" src="imgg/girasoll.png.png">
+        <img class="flor f96" src="imgg/girasoll.png.png">
+        <img class="flor f97" src="imgg/girasoll.png.png">
+
+        <img class="flor f98" src="imgg/girasoll.png.png">
+        <img class="flor f99" src="imgg/girasoll.png.png">
+        <img class="flor f100" src="imgg/girasoll.png.png">
+        <img class="flor f101" src="imgg/girasoll.png.png">
+        <img class="flor f102" src="imgg/girasoll.png.png">
+        <img class="flor f103" src="imgg/girasoll.png.png">
+        <img class="flor f104" src="imgg/girasoll.png.png">
+        <img class="flor f105" src="imgg/girasoll.png.png">
+        <img class="flor f106" src="imgg/girasoll.png.png">
+        <img class="flor f107" src="imgg/girasoll.png.png">
+
+        <img class="flor f108" src="imgg/girasoll.png.png">
+        <img class="flor f109" src="imgg/girasoll.png.png">
+        <img class="flor f110" src="imgg/girasoll.png.png">
+        <img class="flor f111" src="imgg/girasoll.png.png">
+        <img class="flor f112" src="imgg/girasoll.png.png">
+        <img class="flor f113" src="imgg/girasoll.png.png">
+        <img class="flor f114" src="imgg/girasoll.png.png">
+        <img class="flor f115" src="imgg/girasoll.png.png">
+        <img class="flor f116" src="imgg/girasoll.png.png">
+        <img class="flor f117" src="imgg/girasoll.png.png">
+        <img class="flor f118" src="imgg/girasoll.png.png">
+
+        <img class="flor f119" src="imgg/girasoll.png.png">
+        <img class="flor f120" src="imgg/girasoll.png.png">
+        <img class="flor f121" src="imgg/girasoll.png.png">
+        <img class="flor f122" src="imgg/girasoll.png.png">
+        <img class="flor f123" src="imgg/girasoll.png.png">
+        <img class="flor f124" src="imgg/girasoll.png.png">
+        <img class="flor f125" src="imgg/girasoll.png.png">
+        <img class="flor f126" src="imgg/girasoll.png.png">
+        <img class="flor f127" src="imgg/girasoll.png.png">
+        <img class="flor f128" src="imgg/girasoll.png.png">
+
+        <img class="flor f129" src="imgg/girasoll.png.png">
+        <img class="flor f130" src="imgg/girasoll.png.png">
+        <img class="flor f131" src="imgg/girasoll.png.png">
+        <img class="flor f132" src="imgg/girasoll.png.png">
+        <img class="flor f133" src="imgg/girasoll.png.png">
+        <img class="flor f134" src="imgg/girasoll.png.png">
+        <img class="flor f135" src="imgg/girasoll.png.png">
+        <img class="flor f136" src="imgg/girasoll.png.png">
+        <img class="flor f137" src="imgg/girasoll.png.png">
+
+        <img class="flor f138" src="imgg/girasoll.png.png">
+        <img class="flor f139" src="imgg/girasoll.png.png">
+        <img class="flor f140" src="imgg/girasoll.png.png">
+        <img class="flor f141" src="imgg/girasoll.png.png">
+        <img class="flor f142" src="imgg/girasoll.png.png">
+        <img class="flor f143" src="imgg/girasoll.png.png">
+        <img class="flor f144" src="imgg/girasoll.png.png">
+
+        <img class="flor f145" src="imgg/girasoll.png.png">
+        <img class="flor f146" src="imgg/girasoll.png.png">
+        <img class="flor f147" src="imgg/girasoll.png.png">
+        <img class="flor f148" src="imgg/girasoll.png.png">
+        <img class="flor f149" src="imgg/girasoll.png.png">
+
+        <img class="flor f150" src="imgg/girasoll.png.png">
+        <img class="flor f151" src="imgg/girasoll.png.png">
+        <img class="flor f152" src="imgg/girasoll.png.png">
+        <img class="flor f154" src="imgg/girasoll.png.png">
+
+    </div>
+
+
+    <!-- ================= CARTA ================= -->
+
+    <div class="carta">
+
+        <h2>
+            Flores Amarillas para el<br>
+            amor de mi vida:
+        </h2>
+
+        <p>
+            Si pudiera elegir un lugar<br>
+            seguro, sería a tu lado, por qué cuanto más tiempo estoy contigo más iluminas mis dias y más te amo.
+        </p>
+
+        <p>
+            Las flores algún día se marchitan, pero este pequeño detalle quedará para la eternidad. 🌻❤️<br>
+            Porque más que unas flores, quise dejarte un pequeño pedacito de lo que siento por ti, algo que puedas volver a ver y recordar siempre.
+        </p>
+
+        <div class="firma">
+            — TEAMO! —
+        </div>
+
+        <div class="contador">
+
+            <div class="contadorTitulo">
+                Mi amor por ti comenzó hace...
+            </div>
+
+            <div id="tiempo">
+                0 días, 0 horas, 0 minutos, 0 segundos
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= PASTO ================= -->
+
+    <div class="pasto">
+
+        <span>🌼</span>
+        <span>🌻</span>
+        <span>🌼</span>
+        <span>🌻</span>
+        <span>🌼</span>
+        <span>🌻</span>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* ================= ABRIR ================= */
+
+function abrirCarta(){
+
+    document.getElementById("inicio").style.opacity="0";
+
+    setTimeout(()=>{
+
+        document.getElementById("inicio").style.display="none";
+
+    },1200);
+
+    iniciarFloresCaidas();
+
+}
+
+
+/* ================= GIRASOLES QUE CAEN ================= */
+
+function crearGirasolQueCae(){
+
+    const flor=document.createElement("img");
+
+    flor.src="imgg/girasoll.png.png";
+
+    flor.className="florCae";
+
+    const tamaño=25+Math.random()*35;
+
+    flor.style.width=tamaño+"px";
+    flor.style.height=tamaño+"px";
+
+    flor.style.left=Math.random()*100+"vw";
+
+    const duracion=5+Math.random()*5;
+
+    flor.style.animationDuration=duracion+"s";
+
+    document.body.appendChild(flor);
+
+    setTimeout(()=>{
+
+        flor.remove();
+
+        crearGirasolQueCae();
+
+    },duracion*1000);
+
+}
+
+
+function iniciarFloresCaidas(){
+
+    for(let i=0;i<18;i++){
+
+        setTimeout(()=>{
+
+            crearGirasolQueCae();
+
+        },i*350);
+
+    }
+
+}
+
+
+/* ================= CONTADOR ================= */
+
+const fechaInicio=
+new Date("2026-08-08T14:50:00");
+
+function actualizarTiempo(){
+
+    const ahora=new Date();
+
+    const diferencia=
+    ahora-fechaInicio;
+
+    const segundos=
+    Math.floor(diferencia/1000);
+
+    const dias=
+    Math.floor(segundos/86400);
+
+    const horas=
+    Math.floor((segundos%86400)/3600);
+
+    const minutos=
+    Math.floor((segundos%3600)/60);
+
+    const seg=
+    segundos%60;
+
+    document.getElementById("tiempo").textContent=
+    `${dias} días, ${horas} horas, ${minutos} minutos, ${seg} segundos`;
+
+}
+
+actualizarTiempo();
+
+setInterval(actualizarTiempo,1000);
+
+</script>
+
+</body>
+</html>
